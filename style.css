@@ -1,0 +1,44 @@
+body{
+ text-align:center;
+ background:#e8f6ff;
+ font-family:Arial;
+}
+
+.cartoon{
+ width:200px;
+ height:200px;
+ border-radius:50%;
+ margin:auto;
+ position:relative;
+}
+
+/* Characters */
+.boy{ background:#ffcc99; }
+.girl{ background:#ffd1dc; }
+
+.eye{
+ width:20px;
+ height:20px;
+ background:black;
+ border-radius:50%;
+ position:absolute;
+ top:60px;
+}
+
+.left{ left:60px; }
+.right{ right:60px; }
+
+.mouth{
+ width:60px;
+ height:10px;
+ background:black;
+ position:absolute;
+ bottom:50px;
+ left:70px;
+ border-radius:10px;
+}
+
+textarea{
+ width:300px;
+ height:80px;
+}

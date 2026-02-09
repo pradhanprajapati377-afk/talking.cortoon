@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Talking Cartoon Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎤 Hindi Talking Cartoon</h2>
+
+<!-- Character Selection -->
+<select id="character">
+  <option value="boy">Boy</option>
+  <option value="girl">Girl</option>
+</select>
+
+<!-- Speed Control -->
+<br><br>
+<label>Voice Speed:</label>
+<input type="range" id="speed" min="0.5" max="2" step="0.1" value="1">
+
+<br><br>
+
+<div class="cartoon boy" id="cartoon">
+  <div class="eye left"></div>
+  <div class="eye right"></div>
+  <div class="mouth" id="mouth"></div>
+</div>
+
+<br>
+
+<textarea id="text" placeholder="Yahan story ya dialogue likho..."></textarea>
+<br><br>
+
+<button onclick="speak()">Speak</button>
+<button onclick="storyMode()">Story Mode</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
